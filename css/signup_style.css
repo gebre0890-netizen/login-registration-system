@@ -1,0 +1,112 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-image: url("background.png");
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  font-family: sans-serif;
+}
+
+.box2 {
+  height: 100%;
+  width: 250px;
+  background-color: rgba(2, 0, 5, 0.9);
+  position: absolute;
+  color: white;
+  transform: translate(-50%, -50%);
+  left: 50%;
+  top: 50%;
+  padding: 30px;
+  border-radius: 30px;
+  opacity: 80%;
+}
+
+h1 {
+  margin: 0;
+  padding-bottom: 20px;
+  text-align: center;
+  font-size: 25px;
+}
+
+.err {
+  color: red;
+  font-size: 12px;
+  margin-bottom: 15px;
+  background-color: rgba(255, 0, 0, 0.1);
+  padding: 8px;
+  border-radius: 5px;
+  text-align: center;
+}
+
+.box2 input {
+  width: 100%;
+  margin-bottom: 20px;
+  color: white;
+  box-sizing: border-box;
+}
+
+.box2 input[type="text"],
+.box2 input[type="password"],
+.box2 input[type="email"] {
+  border: none;
+  border-bottom: 1px solid #fff;
+  background: transparent;
+  outline: none;
+  height: 30px;
+  font-size: 15px;
+  padding: 0 5px;
+}
+
+.box2 input[type="submit"] {
+  border: none;
+  background-color: aquamarine;
+  outline: none;
+  height: 40px;
+  color: white;
+  border-radius: 20px;
+  font-size: large;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.box2 input[type="submit"]:hover {
+  cursor: pointer;
+  background-color: #ffc107;
+}
+
+/* Radio button styling */
+.sex-label {
+  display: block;
+  margin-bottom: 10px;
+  color: white;
+  font-weight: bold;
+}
+
+.radio-option {
+  display: inline-block;
+  margin-right: 20px;
+  margin-bottom: 20px;
+  color: white;
+}
+
+.radio-option input[type="radio"] {
+  width: auto;
+  margin-right: 5px;
+}
+
+/* Link styling */
+.box2 a {
+  color: #ffc107;
+  text-decoration: none;
+}
+
+.box2 a:hover {
+  text-decoration: underline;
+}
+
+/* Placeholder styling */
+.box2 input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
